@@ -1,0 +1,184 @@
+[
+  {
+    "title": "Recursos Académicos y Laborales",
+    "subtitle": "Empleo y Becas",
+    "description": "Información para conseguir trabajo, acceder a un empleo, obtener becas parciales según programa académico a cursar.",
+    "number": "1",
+    "linkText": "Ver Ofertas",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoBriefcaseOutline",
+      "secondaryIcon": "IoSchoolOutline",
+      "primaryColor": "text-indigo-600",
+      "secondaryColor": "text-yellow-600"
+    }
+  },
+  {
+    "title": "Asesoría Educativa",
+    "subtitle": "Guías y Rendimiento",
+    "description": "Guías académicas** para preparar pruebas saber, acertar en elección de carrera universitaria, tener excelente rendimiento académico en educación secundaria, superior y de postgrado, procurar obtener cupo en Universidad Pública o el Sena.",
+    "linkText": "Preparar Saber",
+    "number": "2",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoBookOutline",
+      "secondaryIcon": "IoCheckmarkCircleOutline",
+      "primaryColor": "text-green-600",
+      "secondaryColor": "text-blue-600"
+    }
+  },
+  {
+    "title": "Apoyo Deportivo",
+    "subtitle": "Actividades y Equipamiento",
+    "description": "Apoyo para planear, programar y realizar actividades de prácticas deportivas** (por ejemplo, para copas relámpago de deportes de conjunto, para adquirir bicicleta nueva o usada a menor precio).",
+    "linkText": "Ver Programas",
+    "number": "3",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoBicycleOutline",
+      "secondaryIcon": "IoFootballOutline",
+      "primaryColor": "text-red-500",
+      "secondaryColor": "text-gray-700"
+    }
+  },
+  {
+    "title": "Gestión de Servicios Profesionales",
+    "subtitle": "Salud, Leyes y Finanzas",
+    "description": "Gestión del servicio de profesionales** (medicina, odontología, contaduría, economía, derecho, y más) a tarifas menores.",
+    "linkText": "Contactar Profesionales",
+    "number": "4",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoLayersOutline",
+      "secondaryIcon": "IoMedkitOutline",
+      "primaryColor": "text-teal-600",
+      "secondaryColor": "text-purple-600"
+    }
+  },
+  {
+    "title": "Acceso a Cursos de Conducción",
+    "subtitle": "Licencias y Trámites",
+    "description": "Información como acceder a Cursos de conducción carro y/o moto** con la respectiva licencia o trámites de renovación, subir categoría de éstas a una menor tarifa.",
+    "linkText": "Inscribirse Ahora",
+    "number": "5",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoCarOutline",
+      "secondaryIcon": "IoTicketOutline",
+      "primaryColor": "text-orange-500",
+      "secondaryColor": "text-red-700"
+    }
+  },
+  {
+    "title": "Orientación para Iniciativas",
+    "subtitle": "Ambiental, Artístico y Social",
+    "description": "Orientación y disposición de apoyo pertinente para sus iniciativas de todo orden** de contenido ambiental, artístico, musical, lúdico, recreativo, comunitario, social, y demás referibles. Complementado con orientación para aplicación básica la Inteligencia Artificial.",
+    "linkText": "Desarrollar Iniciativa",
+    "number": "6",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoBulbOutline",
+      "secondaryIcon": "IoColorPaletteOutline",
+      "primaryColor": "text-pink-600",
+      "secondaryColor": "text-yellow-400"
+    }
+  },
+  {
+    "title": "Orientación para Trámites",
+    "subtitle": "Económicos, Financieros y Legales",
+    "description": "Orientación totalmente confiable para adelantar gestiones económicas, financieras, jurídicas, cívicas, sociales, humanitarias u otras** a cualquier nivel.",
+    "linkText": "Solicitar Asesoría",
+    "number": "7",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoWalletOutline",
+      "secondaryIcon": "IoGlobeOutline",
+      "primaryColor": "text-blue-700",
+      "secondaryColor": "text-green-500"
+    }
+  },
+  {
+    "title": "Acompañamiento Empresarial",
+    "subtitle": "Superación Socioeconómica",
+    "description": "Acompañamiento en especial previo, a sus propuestas de superación socioeconómica y profesional.** Compartiéndoles formatos, guías e instructivos para ser exitos@s en el emprendimiento. **Complementado con análisis múltiple** de selección de las mejores alternativas a fin de tomar decisiones beneficiosas de manera integral en su propósito de tener mejores condiciones económicas personales y familiares.",
+    "linkText": "Emprender Ya",
+    "number": "8",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoRocketOutline",
+      "secondaryIcon": "IoStatsChartOutline",
+      "primaryColor": "text-indigo-800",
+      "secondaryColor": "text-cyan-400"
+    }
+  },
+  {
+    "title": "Asesoría para Beneficios Sociales",
+    "subtitle": "Subsidios y Sisbén",
+    "description": "Importante asesoría para acceder a beneficios de programas sociales subsidiados** que ofrece el Estado a través del Gobierno nacional, Dptal o Municipal, para lo cual es prioritario contar con el registro en el Sistema de Selección de Beneficiarios - Sisbén de los diferentes programas (salud, educación, vivienda, subsidio al desempleo, al servicio militar, al crédito educativo entre otros).",
+    "linkText": "Consultar Beneficios",
+    "number": "9",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoPeopleOutline",
+      "secondaryIcon": "IoDocumentTextOutline",
+      "primaryColor": "text-fuchsia-600",
+      "secondaryColor": "text-lime-500"
+    }
+  },
+  {
+    "title": "Programa IVIPROAPRO",
+    "subtitle": "Asesoría de Vivienda",
+    "description": "IVIPROAPRO: programa de asesoría y acompañamiento especial para llegar a tener vivienda propia preferible subsidiada**, o adquirida a través de pagar con lo que es el valor del canon de arrendamiento que actualmente tiene su cargo.",
+    "linkText": "Ver Programa",
+    "number": "10",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoHomeOutline",
+      "secondaryIcon": "IoKeyOutline",
+      "primaryColor": "text-amber-700",
+      "secondaryColor": "text-slate-600"
+    }
+  },
+  {
+    "title": "Trámites Pensionales y Laborales",
+    "subtitle": "Exgerente AFP-ARL",
+    "description": "En condición de Exgerente AFP-ARL del Instituto de los Seguros Sociales Rda**, asesoría para trámites de la pensión por edad o por invalidez, y liquidaciones correctas de prestaciones económicas (salario, primas, vacaciones, cesantías, y salario integral).",
+    "linkText": "Consultar Pensión",
+    "number": "11",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoHourglassOutline",
+      "secondaryIcon": "IoDocumentAttachOutline",
+      "primaryColor": "text-rose-600",
+      "secondaryColor": "text-gray-800"
+    }
+  },
+  {
+    "title": "Servicios para la Familia",
+    "subtitle": "Amigos del Progreso",
+    "description": "Servicio de conferencias, a tarifa especial para integrantes Amigos del Progreso**, en temas: socioeconómicos y políticos, convivencia familiar para fortalecer la familia como base de la sociedad, social, comunitaria e integral, progreso económico, y orden integral direccionado a lograr una mejor vida personal y familiar.",
+    "linkText": "Ver Temas",
+    "number": "12 ",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoHeartOutline",
+      "secondaryIcon": "IoPeopleCircleOutline",
+      "primaryColor": "text-pink-500",
+      "secondaryColor": "text-yellow-700"
+    }
+  },
+  {
+    "title": "Orientación Ciudadana",
+    "subtitle": "Trámites y Deberes",
+    "description": "Orientación seria y absolutamente confiable: sobre trámites con Entidades del Estado** (Alcaldías, Gobernación, nivel nacional), aclarar situación libreta militar, para ejercer derechos y cumplir deberes tanto con la administración pública, como con empresas del sector privado, o sencillamente con particulares.",
+    "linkText": "Guía de Trámites",
+    "number": "13",
+    "linkHref": "#",
+    "iconConfig": {
+      "primaryIcon": "IoShieldCheckmarkOutline",
+      "secondaryIcon": "IoSearchOutline",
+      "primaryColor": "text-indigo-900",
+      "secondaryColor": "text-gray-400"
+    }
+  }
+]
