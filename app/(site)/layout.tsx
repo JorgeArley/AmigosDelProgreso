@@ -31,7 +31,8 @@ export default function RootLayout({
                 <div className="mt-1 flex justify-start text-lg  sm:justify-center ">
                   {/* <Navbar /> */}
                   <p className="text-bold  ">
-                    Conformado el 1° de octubre de 1993
+                    Organización socio-comunitaria conformada el 1° de octubre
+                    de 1993
                   </p>
                 </div>
               </div>
