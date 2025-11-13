@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { IoSearchOutline, IoCartOutline } from "react-icons/io5";
 
 import { useUIStore } from "@/store";
 import Image from "next/image";

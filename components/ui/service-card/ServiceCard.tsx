@@ -57,14 +57,16 @@ export const ServiceCard = ({ data }: ServiceCardProps) => {
 
         <p className="mt-4 text-gray-500 text-base">{description}</p>
 
-        <div>
+        <div className="flex items-center justify-between">
           <a
             href={linkHref}
             className="block mt-6 text-sm font-medium text-indigo-600 hover:text-indigo-800 transition duration-150 ease-in-out"
           >
             {linkText} &rarr;
           </a>
-          <h2>{number}</h2>
+          <h2 className="text-4xl text-[#d2882a] text-shadow-blue-400 font-medium">
+            {number}
+          </h2>
         </div>
       </div>
     </div>

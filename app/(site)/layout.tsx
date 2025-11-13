@@ -21,7 +21,7 @@ export default function RootLayout({
         <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-[#E1C920]">
           <main className="flex min-h-screen w-full max-w-7xl flex-col py-6 bg-white dark:bg-[#F1F1F1]  px-2">
             <TopMenu />
-            <header className="grid grid-cols-1 gap-4 items-center sm:grid-cols-3">
+            <header className="grid grid-cols-1 gap-4 pt-6 sm:grid-cols-3 bg-[url('https://res.cloudinary.com/ddwclfjby/image/upload/v1763049227/ondas-vectoriales-yellow_faildg.png')] w-full  bg-center bg-no-repeat">
               <div className="col-span-2 flex-col items-center justify-center ">
                 <div className="flex items-center justify-center sm:">
                   <h1 className="text-5xl font-extrabold text-black dark:text-[#206537] sm:text-6xl ">
@@ -38,13 +38,13 @@ export default function RootLayout({
               <div className="flex items-end justify-center">
                 <Image
                   src="https://res.cloudinary.com/ddwclfjby/image/upload/v1762814043/adp-without-background-_wzn2ey.png"
-                  width={200}
-                  height={200}
+                  width={400}
+                  height={400}
                   alt="Picture of the author"
                 />
               </div>
             </header>
-            {children}
+            <div className="my-3">{children}</div>
           </main>
         </div>
       </body>
